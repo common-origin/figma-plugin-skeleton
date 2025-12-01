@@ -1,0 +1,9 @@
+{
+  "name": "Design System Skeleton Loader",
+  "id": "auto-generated-skeleton-plugin",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"],
+  "enableProposedApi": false,
+  "capabilities": []
+}
